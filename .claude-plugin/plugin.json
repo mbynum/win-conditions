@@ -1,0 +1,10 @@
+{
+  "name": "win-conditions",
+  "description": "Rewrite a rough or over-specified prompt into an outcome-based one, collect what is missing, and hand it to where it will run.",
+  "author": {
+    "name": "Matt Bynum"
+  },
+  "homepage": "https://github.com/mbynum/win-conditions",
+  "repository": "https://github.com/mbynum/win-conditions",
+  "license": "MIT"
+}

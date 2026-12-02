@@ -1,0 +1,11 @@
+{
+  "name": "win-conditions",
+  "owner": { "name": "Matt Bynum" },
+  "plugins": [
+    {
+      "name": "win-conditions",
+      "source": "./",
+      "description": "Rewrite a rough or over-specified prompt into an outcome-based one, collect what is missing, and hand it to where it will run."
+    }
+  ]
+}
