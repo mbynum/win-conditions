@@ -28,20 +28,52 @@ wrong before rewriting. `coach` builds a prompt from nothing by interview.
 
 ## Install
 
-Claude Code:
+### Claude Code
+
+Win Conditions installs as a plugin, straight from this repository. Run these two
+commands inside a Claude Code session:
 
 ```
 /plugin marketplace add mbynum/win-conditions
 /plugin install win-conditions@win-conditions
 ```
 
+The first command tells Claude Code that this repository is a place to get plugins
+from. The second installs the plugin from it. From a plain terminal, the same two
+steps are:
+
+```
+claude plugin marketplace add mbynum/win-conditions
+claude plugin install win-conditions@win-conditions
+```
+
 The skill then runs as `/win-conditions:win-conditions`.
 
-Claude apps (claude.ai and desktop): zip the `skills/win-conditions` folder and
-add it under Customize, Skills, Upload skill.
+Plugins from outside Anthropic's official directory do not update themselves by
+default. To get the latest version, run:
 
-Anything else that reads skills: copy `skills/win-conditions` into its skills
-folder.
+```
+claude plugin update win-conditions@win-conditions
+```
+
+### Claude apps (claude.ai and desktop)
+
+1. Download
+   [win-conditions-skill.zip](https://github.com/mbynum/win-conditions/releases/latest/download/win-conditions-skill.zip).
+2. In Claude, open Customize, then Skills, then Upload skill, and choose the zip.
+
+### Anything else that reads skills
+
+Copy the `skills/win-conditions` folder into that tool's skills folder.
+
+## How this differs from an automatic prompt improver
+
+Tools such as
+[claude-code-prompt-improver](https://github.com/severity1/claude-code-prompt-improver)
+check every prompt you send and ask questions when one is vague. Win Conditions
+runs only when you call it, before you hand off work that matters. It shows you the
+rewritten prompt, built around the outcome and the person it serves, and it leaves
+a prompt alone when a rewrite would not help. The two work well together.
 
 ## Example
 
