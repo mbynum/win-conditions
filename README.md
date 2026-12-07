@@ -1,6 +1,6 @@
 # Win Conditions
 
-A skill for ChatGPT and Claude that rewrites a rough prompt so it states the outcome you want
+A skill for Claude, ChatGPT and Codex that rewrites a rough prompt so it states the outcome you want
 and leaves the method open.
 
 A weak prompt tells the model what to do and how to do it. A strong prompt says
@@ -11,8 +11,9 @@ and sends the result to wherever it will run.
 
 ## What it does
 
-Open a [ChatGPT chat with the skill selected](#chatgpt), or use the Win Conditions
-command in Claude. Give it the request you were about to make.
+Open a [ChatGPT chat with the skill selected](#chatgpt), use the Win Conditions
+command in Claude, or type `$win-conditions` in [Codex](#codex). Give it the request
+you were about to make.
 
 1. It checks whether the request should be rewritten at all. It leaves "write a
    merge sort" alone.
@@ -78,6 +79,24 @@ If the upload option is missing, check
 [ChatGPT skill availability and workspace settings](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 You can also paste the [skill instructions](skills/win-conditions/SKILL.md) into a new chat
 and ask ChatGPT to apply them to your rough prompt.
+
+### Codex
+
+1. Copy the skill into your personal Codex skills folder:
+
+   ```
+   git clone https://github.com/mbynum/win-conditions
+   cp -R win-conditions/skills/win-conditions ~/.codex/skills/
+   ```
+
+   To install it for one project only, copy the folder into `.agents/skills/` at the
+   top of that repository.
+2. Start Codex and type `$win-conditions` followed by the request you were about to
+   make. Restart Codex if the skill does not appear.
+
+Codex has no multiple-choice question tool, so the questions arrive as a short text
+list, and the rewrite comes back as text to run where you choose. Tested with Codex
+CLI 0.163.0.
 
 ### Anything else that reads skills
 
