@@ -1,6 +1,6 @@
 # Win Conditions
 
-A skill for Claude that rewrites a rough prompt so it states the outcome you want
+A skill for ChatGPT and Claude that rewrites a rough prompt so it states the outcome you want
 and leaves the method open.
 
 A weak prompt tells the model what to do and how to do it. A strong prompt says
@@ -11,7 +11,8 @@ and sends the result to wherever it will run.
 
 ## What it does
 
-Type `/win-conditions` followed by the request you were about to make.
+Open a [ChatGPT chat with the skill selected](#chatgpt), or use the Win Conditions
+command in Claude. Give it the request you were about to make.
 
 1. It checks whether the request should be rewritten at all. It leaves "write a
    merge sort" alone.
@@ -61,6 +62,22 @@ claude plugin update win-conditions@win-conditions
 1. Download
    [win-conditions-skill.zip](https://github.com/mbynum/win-conditions/releases/latest/download/win-conditions-skill.zip).
 2. In Claude, open Customize, then Skills, then Upload skill, and choose the zip.
+
+### ChatGPT
+
+1. Download the released
+   [win-conditions-skill.zip](https://github.com/mbynum/win-conditions/releases/latest/download/win-conditions-skill.zip).
+2. In the ChatGPT sidebar, open **Plugins → Skills**. Choose **Add → Upload from your computer**
+   and select the ZIP. Wait for **Skill uploaded**.
+3. Under **Created by me**, open **More actions** for **win conditions** and choose **Chat**.
+   This opens a fresh chat with the skill selected. Ask it to improve a rough prompt and
+   give you the rewrite to copy. For example, try “Write a five-bullet email to a prospect
+   after a product demo.”
+
+If the upload option is missing, check
+[ChatGPT skill availability and workspace settings](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+You can also paste the [skill instructions](skills/win-conditions/SKILL.md) into a new chat
+and ask ChatGPT to apply them to your rough prompt.
 
 ### Anything else that reads skills
 
